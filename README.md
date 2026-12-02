@@ -1,5 +1,9 @@
 # ALD — Adapt, Label, Distill
 
+**Paper:** [Adapt, Label, Distill: Foundation-Model Supervision for Efficient Object Detection](https://arxiv.org/abs/2611.31604)  
+**Authors:** Zhengye Yang, Anthony Wang, Yuyang Li, Mehmet Kerem Turkcan, Beizhan Yan, Zoran Kostic  
+**Preprint:** arXiv:2611.31604 [cs.CV], 2026 · [PDF](https://arxiv.org/pdf/2611.31604)
+
 > [!IMPORTANT]
 > ## TL;DR
 > **Train a compact object detector for deployment in your domain—even with limited labeled data.**
@@ -46,15 +50,17 @@ For metric definitions and evaluation settings, see the [evaluation protocol](pi
 
 ## Citation
 
-If you use ALD in your research, please cite our paper. The BibTeX below is a **placeholder**: the title follows the current manuscript; authors and publication details are not yet recorded in this repository. Do not use this unfinished entry as a final citation.
+If you use ALD in your research, please cite our paper:
 
 ```bibtex
 @misc{ald,
-  title  = {Adapt, Label, Distill: Adapting {SAM3} as an Offline Teacher for Compact Object Detection},
-  author = {TODO: confirmed author list},
-  year   = {TODO},
-  note   = {TODO: publication or preprint details},
-  url    = {TODO}
+  title         = {Adapt, Label, Distill: Foundation-Model Supervision for Efficient Object Detection},
+  author        = {Zhengye Yang and Anthony Wang and Yuyang Li and Mehmet Kerem Turkcan and Beizhan Yan and Zoran Kostic},
+  year          = {2026},
+  eprint        = {2611.31604},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CV},
+  url           = {https://arxiv.org/abs/2611.31604}
 }
 ```
 
@@ -67,3 +73,4 @@ Third-party components retain their respective licenses; see [Third-party notice
 ## Acknowledgments
 
 ALD builds on [SAM3](https://github.com/facebookresearch/sam3) and [Ultralytics YOLO](https://github.com/ultralytics/ultralytics). Source provenance is documented in the [integration notes](docs/PRIVATE_INTEGRATION.md).
+
